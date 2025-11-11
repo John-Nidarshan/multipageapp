@@ -1,7 +1,7 @@
 import streamlit as st
 import math
 
-st.title("🧮 Calculator App")
+st.title("Calculator App")
 
 num1 = st.number_input("Enter first number", value=0.0)
 num2 = st.number_input("Enter second number", value=0.0)
